@@ -1,0 +1,104 @@
+h1 {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 100%;
+}
+
+h2 {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+}
+
+h4 {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+}
+.main {
+  position: relative;
+  &.sm {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  &__bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    img {
+      @include fullImage;
+    }
+  }
+}
+.anchor {
+  position: relative;
+  top: -88.86px;
+}
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-family: $mainFont;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  padding: 16px 55px 16px 20px;
+  &.primary {
+    background: $primary;
+    border-radius: 4px;
+    color: $white;
+    &:hover {
+      opacity: 1;
+      background: $main;
+    }
+  }
+  span {
+    width: 15px;
+    height: 15px;
+    display: flex;
+    margin-right: 32px;
+    img {
+      width: 100%;
+    }
+  }
+}
+.input {
+  display: flex;
+  &__outer {
+    p {
+      margin-bottom: 10px;
+    }
+  }
+  input,
+  textarea {
+    width: 100%;
+    font-family: $mainFont;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #000000;
+    padding: 18px 14px;
+    background: #eaeaea;
+    border: 0.5px solid #000000;
+    border-radius: 4px;
+    resize: unset;
+    transition: 0.3s ease;
+    &:focus {
+      border-color: $primary;
+    }
+  }
+}

@@ -1,0 +1,73 @@
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  @include nav-xlg-xxlg;
+  @include footer-xlg-xxlg;
+  @include login-xlg-xxlg;
+
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  .anchor {
+    top: -81.86px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+}
+// 930px
+@include md-lg {
+  @include hero-md-lg;
+  @include info-md-lg;
+  @include mission-md-lg;
+  @include services-md-lg;
+  @include coverage-md-lg;
+  @include partners-md-lg;
+  @include footer-md-lg;
+  @include login-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1,
+  h2 {
+    font-size: 24px;
+  }
+  h3 {
+    font-size: 20px;
+  }
+  h4 {
+    font-size: 18px;
+  }
+
+  @include mission-sm-md;
+  @include services-sm-md;
+  @include footer-sm-md;
+}
+// 540px
+@include xsm-sm {
+  .input {
+    input,
+    textarea {
+      padding: 16px 14px;
+      font-size: 15px;
+    }
+  }
+  .anchor {
+    top: -79px;
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include info-xsm-sm;
+  @include coverage-xsm-sm;
+  @include partners-xsm-sm;
+  @include footer-xsm-sm;
+  @include login-xsm-sm;
+}
